@@ -1,6 +1,6 @@
 import { Trash2, ArrowUpCircle, ArrowDownCircle } from 'lucide-react';
 import { Transaction } from '../types';
-import { formatCurrency, formatDate } from '../utils/formatters';
+import { formatCurrency } from '../utils/formatters';
 
 interface TransactionHistoryProps {
   transactions: Transaction[];
